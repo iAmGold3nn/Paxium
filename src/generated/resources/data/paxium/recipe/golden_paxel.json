@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "1": {
+      "item": "minecraft:golden_pickaxe"
+    },
+    "2": {
+      "item": "minecraft:golden_shovel"
+    },
+    "3": {
+      "item": "minecraft:golden_axe"
+    },
+    "4": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "123",
+    " 4 ",
+    " 4 "
+  ],
+  "result": {
+    "count": 1,
+    "id": "paxium:golden_paxel"
+  }
+}

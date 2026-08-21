@@ -4,11 +4,11 @@
     "item": "minecraft:netherite_ingot"
   },
   "base": {
-    "item": "paxelsfordummies:diamond_paxel"
+    "item": "paxium:diamond_paxel"
   },
   "result": {
     "count": 1,
-    "id": "paxelsfordummies:netherite_paxel"
+    "id": "paxium:netherite_paxel"
   },
   "template": {
     "item": "minecraft:netherite_upgrade_smithing_template"

@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[0,)"
+license = "MIT"
+
+[[mods]]
+    modId = "paxium"
+    version = "0.2.2"
+    displayName = "Paxium"
+    logoFile = "logo.png"
+    authors = "iamgold3nn"
+    description = '''A simple and highly compatible Paxel Mod'''
+    itemIcon = "paxium:unobtainium_paxel"
+
+[[dependencies.paxium]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[${neoforge_version},)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.paxium]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "${minecraft_version_range}"
+    ordering = "NONE"
+    side = "BOTH"
+
+# ATM Stuff
+[[dependencies.paxium]]
+modId="allthemodium"
+type="optional"
+versionRange="[1.21,)"
+side="BOTH"

@@ -126,13 +126,17 @@ dependencies {
         runtimeOnly("mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}")
     }
 
-    compileOnly("dev.emi:emi-neoforge:${emi_version}+${minecraft_version}:api")
-    def emi = "dev.emi:emi-neoforge:${emi_version}+${minecraft_version}"
-    if (recipe_viewer == 'emi' || recipe_viewer == 'hybrid') {
-        runtimeOnly(emi)
-    }
+    compileOnly "curse.maven:jade-324717:${jade_id}"
 
-    implementation "curse.maven:jade-324717:${jade_id}"
+    compileOnly "curse.maven:allthemodium-364466:7269921"
+
+    compileOnly "curse.maven:ato-405593:7027340"
+
+    compileOnly "curse.maven:geckolib-388172:7023453"
+
+    //runtimeOnly "curse.maven:mekanism-268560:5680395"
+    //runtimeOnly "curse.maven:mekanism-tools-268567:5680399"
+
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
