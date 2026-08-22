@@ -128,10 +128,9 @@ dependencies {
 
     compileOnly "curse.maven:jade-324717:${jade_id}"
 
+    // allthemodium
     compileOnly "curse.maven:allthemodium-364466:7269921"
-
     compileOnly "curse.maven:ato-405593:7027340"
-
     compileOnly "curse.maven:geckolib-388172:7023453"
 
     //runtimeOnly "curse.maven:mekanism-268560:5680395"

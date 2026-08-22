@@ -1,6 +1,7 @@
 package net.iamgold3nn.paxium;
 
 import net.iamgold3nn.paxium.compat.AllTheModiumTools;
+import net.iamgold3nn.paxium.compat.CompatManager;
 import net.iamgold3nn.paxium.registries.ModItems;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
@@ -25,9 +26,7 @@ public class Paxium {
 
 		ModItems.register(eventBus);
 
-		if (ModList.get().isLoaded("allthemodium")) {
-			AllTheModiumTools.init();
-		}
+		CompatManager.init();
 	}
 
     @SubscribeEvent

@@ -5,18 +5,6 @@
     "paxium:iron_paxel",
     "paxium:golden_paxel",
     "paxium:diamond_paxel",
-    "paxium:netherite_paxel",
-    {
-      "id": "allthemodium:allthemodium_paxel",
-      "required": false
-    },
-    {
-      "id": "allthemodium:vibranium_paxel",
-      "required": false
-    },
-    {
-      "id": "allthemodium:unobtainium_paxel",
-      "required": false
-    }
+    "paxium:netherite_paxel"
   ]
 }
