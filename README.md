@@ -33,7 +33,7 @@ Then Paxium may be a good fit for you.
 
 Currently supported:
 
-* [AllTheModium](https://www.curseforge.com/minecraft/mc-mods/all-the-modium)
+* [AllTheModium](https://www.curseforge.com/minecraft/mc-mods/allthemodium)
 
 ## Roadmap
 
