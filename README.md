@@ -45,7 +45,7 @@ Compatibility is made manually rather than automatically generating Paxels for e
 
 Planned compatibility includes:
 
-* [Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/ae2)
+* [Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)
 * [The Aether](https://www.curseforge.com/minecraft/mc-mods/aether)
 * [Create: Stuff & Additions](https://www.curseforge.com/minecraft/mc-mods/create-stuff-additions)
 * [Immersive Engineering](https://www.curseforge.com/minecraft/mc-mods/immersive-engineering)
