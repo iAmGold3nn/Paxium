@@ -66,7 +66,7 @@ If it makes sense for Paxium, I'll definitely consider adding compatibility for 
 
 ### Mekanism
 
-Special thanks to the **Mekanism team** for creating the textures used for the Diamond and Netherite Paxels from the **Mekanism Tools** addon.
+Special thanks to the [Mekanism team](https://www.curseforge.com/minecraft/mc-mods/mekanism) for creating the textures used for the Diamond and Netherite Paxels from the **Mekanism Tools** addon.
 
 I obviously took a lot of inspiration from their sprites, but I also wanted to keep my modpack lightweight and avoid adding unnecessary content.
 
@@ -74,7 +74,7 @@ Nothing against the work of the Mekanism team, of course — it's simply what wo
 
 ### Paxels for Dummies
 
-Paxium is a fork of **Paxels for Dummies**.
+Paxium is a fork of [Paxels for Dummies](https://www.curseforge.com/minecraft/mc-mods/paxels-for-dummies).
 
 However, the compatibility framework used by Paxium was made by me.
 
