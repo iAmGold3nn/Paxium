@@ -1,5 +1,11 @@
 # Changelog
 
+## Version 0.2.3
+
+* Added custom creative tab
+* Implemented ATM Compat fix for creative tab
+* Fixed item tags (i just forgot to save properly and pushed the mod lol)
+
 ## Version 0.2.2
 
 * Fixed item tags being incorrectly generated
