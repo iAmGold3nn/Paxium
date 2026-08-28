@@ -1,12 +1,11 @@
 package net.iamgold3nn.paxium;
 
-import net.iamgold3nn.paxium.compat.AllTheModiumTools;
 import net.iamgold3nn.paxium.compat.CompatManager;
+import net.iamgold3nn.paxium.registries.ModCreativeModeTabs;
 import net.iamgold3nn.paxium.registries.ModItems;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
@@ -23,6 +22,8 @@ public class Paxium {
 
 	public Paxium(IEventBus eventBus) {
 		NeoForge.EVENT_BUS.register(this);
+
+		ModCreativeModeTabs.register(eventBus);
 
 		ModItems.register(eventBus);
 
